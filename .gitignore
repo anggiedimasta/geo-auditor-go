@@ -1,0 +1,13 @@
+# Go
+geo-auditor
+*.exe
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Keep embedded dist
+!cmd/http/dist/
+
+# OS
+.DS_Store
